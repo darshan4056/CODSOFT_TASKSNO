@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlogSpace | Explore Ideas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">Blog<span>Space.</span></a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#blogs">Articles</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <button id="themeBtn" class="theme-btn">🌙</button>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="tag">WELCOME TO BLOGSPACE</span>
+        <h1>Explore Ideas.<br>Discover Stories.</h1>
+        <p>Discover interesting articles, technology trends,
+        creative ideas and stories that inspire you.</p>
+        <a href="#blogs" class="hero-btn">Explore Articles →</a>
+    </div>
+    <div class="hero-image">
+        <img src="images/hero.jpg" alt="Featured blog">
+    </div>
+</section>
+
+<section class="categories" id="categories">
+    <h2>Explore Categories</h2>
+    <div class="category-list">
+        <button class="category-btn active" data-category="All">All</button>
+        <button class="category-btn" data-category="Technology">Technology</button>
+        <button class="category-btn" data-category="Programming">Programming</button>
+        <button class="category-btn" data-category="Design">Design</button>
+        <button class="category-btn" data-category="Lifestyle">Lifestyle</button>
+    </div>
+</section>
+
+<section class="blogs-section" id="blogs">
+    <div class="section-heading">
+        <div>
+            <span class="tag">OUR BLOG</span>
+            <h2>Latest Articles</h2>
+        </div>
+        <input type="search" id="searchInput"
+        placeholder="Search articles...">
+    </div>
+
+    <div class="blog-grid" id="blogGrid"></div>
+
+    <p id="noResults" class="no-results" hidden>
+        No articles found.
+    </p>
+
+    <button id="loadMore" class="load-btn">Load More</button>
+</section>
+
+<section class="about" id="about">
+    <h2>About BlogSpace</h2>
+    <p>BlogSpace is a place to explore knowledge,
+    discover new ideas and stay updated with the latest trends.</p>
+</section>
+
+<footer>
+    <h2>BlogSpace.</h2>
+    <p>Explore Ideas. Discover Stories.</p>
+    <p>© 2026 BlogSpace. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
