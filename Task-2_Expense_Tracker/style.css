@@ -1,0 +1,219 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #cbd5e1;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 22px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.card h3 {
+    color: #cbd5e1;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.card h2 {
+    font-size: 23px;
+}
+
+.income h2 {
+    color: #4ade80;
+}
+
+.expense h2 {
+    color: #fb7185;
+}
+
+.form-section,
+.history {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #475569;
+    border-radius: 7px;
+    background: #0f172a;
+    color: white;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #38bdf8;
+}
+
+button {
+    padding: 12px;
+    background: #0284c7;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #0369a1;
+}
+
+#cancelEdit {
+    background: #64748b;
+}
+
+#search {
+    margin-bottom: 12px;
+}
+
+.filters {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+#transactionList {
+    list-style: none;
+}
+
+.transaction {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    background: #0f172a;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.transaction-info {
+    min-width: 0;
+}
+
+.transaction-info p {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.transaction-actions {
+    display: flex;
+    gap: 7px;
+}
+
+.transaction-actions button {
+    padding: 8px 10px;
+    font-size: 12px;
+}
+
+.edit-btn {
+    background: #d97706;
+}
+
+.delete-btn {
+    background: #dc2626;
+}
+
+.positive {
+    color: #4ade80;
+    white-space: nowrap;
+}
+
+.negative {
+    color: #fb7185;
+    white-space: nowrap;
+}
+
+.empty {
+    text-align: center;
+    color: #94a3b8;
+    padding: 20px;
+}
+
+.clear-btn {
+    background: #dc2626;
+    width: 100%;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    color: #94a3b8;
+    padding: 15px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .summary {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    .filters {
+        flex-direction: column;
+    }
+
+    .transaction {
+        flex-wrap: wrap;
+    }
+}
